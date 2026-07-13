@@ -1,0 +1,27 @@
+week_start,dimension_type,dimension_value,sessions,avg_time_on_page_sec,bounce_rate_pct
+2026-06-29,page,/crypto-basics-101,9800,142,38.1
+2026-06-29,page,/crypto-basics-102,4100,168,33.4
+2026-06-29,page,/crypto-basics-201,1850,201,29.7
+2026-06-29,page,/state-of-crypto-2026,6200,95,44.2
+2026-06-29,page,/real-stories,3300,88,47.5
+2026-06-29,page,/real-stories/maria-elementary-teacher,780,205,31.0
+2026-06-29,page,/get-involved,2600,61,52.8
+2026-06-29,page,/about,1900,54,58.3
+2026-07-06,page,/crypto-basics-101,9200,145,37.6
+2026-07-06,page,/crypto-basics-102,4400,171,32.9
+2026-07-06,page,/crypto-basics-201,2600,214,27.1
+2026-07-06,page,/state-of-crypto-2026,4100,91,46.8
+2026-07-06,page,/real-stories,3150,90,46.9
+2026-07-06,page,/real-stories/maria-elementary-teacher,3900,238,22.4
+2026-07-06,page,/get-involved,2450,63,53.1
+2026-07-06,page,/about,1850,55,58.0
+2026-06-29,source,Organic Search,18500,,
+2026-06-29,source,Direct,9700,,
+2026-06-29,source,Social - Organic,6800,,
+2026-06-29,source,Referral,4200,,
+2026-06-29,source,Email,4300,,
+2026-07-06,source,Organic Search,17200,,
+2026-07-06,source,Direct,9500,,
+2026-07-06,source,Social - Organic,10900,,
+2026-07-06,source,Referral,2600,,
+2026-07-06,source,Email,3900,,

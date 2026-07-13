@@ -1,0 +1,11 @@
+date,page_or_flow,change_tested,hypothesis,result,status
+2026-03-02,/crypto-basics-101,Moved course-start CTA above the fold,More people click into the first lesson if the CTA doesn't require scrolling,Started rate up from 58% to 70%,Shipped
+2026-03-30,/crypto-basics-102,Added estimated completion time badge (12 min) to course card,Reducing time-investment uncertainty increases starts,No significant change (+1.2%, not significant),Reverted
+2026-04-20,/state-of-crypto-2026,Added a Download PDF button to report landing page,Some visitors want to read offline or share with colleagues,18% of report page visitors used it,Shipped
+2026-05-11,/real-stories,Redesigned story cards with subject photo + one-line quote,Personal photos increase click-through vs. generic icons,Story page CTR up 24%,Shipped
+2026-05-26,101 -> 102 flow,A/B tested inline Continue to 102 nudge vs. end-of-course-only CTA,Inline progress nudges push more repeat course starts than a single end screen,Inline nudge variant: 102 starts up 9 points vs. control,Shipped
+2026-06-08,/crypto-basics-201,Simplified policy/regulation glossary sidebar copy,Reducing jargon density reduces early video drop-off,Small improvement only; drop-off still concentrated at 1:20 mark,Shipped (partial)
+2026-06-22,newsletter signup modal,Delayed signup modal to trigger after course completion instead of on page load,Intent-based timing increases signup rate without hurting session engagement,Signup rate per completer up from 31% (pre-period) trend line to 38% among completers who saw the new modal,Shipped
+2026-06-29,/real-stories/maria-elementary-teacher,Added social share buttons above the fold on individual story page,Easier sharing increases organic reach for standout stories,Story shared 400+ times in first week; drove the social traffic spike seen in weekly traffic data,Shipped
+2026-07-01,mobile nav (site-wide),Simplified mobile nav from 7 items to 4 (Learn / Stories / Report / Get Involved),Fewer choices reduce mobile entry bounce,Testing — insufficient data yet (5 days live),Testing
+2026-07-05,/crypto-basics-201,Proposed: add short recap video before the glossary section,Framing why the material matters before the jargon-heavy section will reduce the 1:20 drop-off,N/A - planned only, not yet built,Planned

@@ -1,0 +1,7 @@
+post_id,date,platform,topic,format,engagement,framing_note,link
+C01,2026-07-10,LinkedIn,Why Crypto Adoption Numbers Are Overstated,Op-ed link post,12400 reactions,Directly challenges State of Crypto 2026 methodology,https://example.com/cfpa/li/overstated-adoption
+C02,2026-07-11,X,Why Crypto Adoption Numbers Are Overstated - thread version,6-post thread,31000 impressions,Picked up by finance journalists per mentions feed,https://example.com/cfpa/x/thread-887
+C03,2026-07-09,YouTube,The Truth About Crypto Scams - explainer series ep. 4,8-min video,9200 views,Uses real scam-victim stories - emotionally compelling,https://example.com/cfpa/yt/scam-series-ep4
+C04,2026-07-08,Instagram,Consumer protection checklist,6-slide carousel,4100 likes,Generic - low engagement relative to their own average,https://example.com/cfpa/ig/checklist-887
+C05,2026-07-12,X,Reacting to the Jax Calloway scam story,Single post plus quote-tweet of the news,18700 impressions,Fast-turnaround reactive post - live within 3 hours of the news,https://example.com/cfpa/x/calloway-reax
+C06,2026-07-05,LinkedIn,Webinar recap - Regulatory Gaps in Crypto Marketing,Native video recap,3800 reactions,Policy-wonk audience only - low reach outside DC,https://example.com/cfpa/li/webinar-recap

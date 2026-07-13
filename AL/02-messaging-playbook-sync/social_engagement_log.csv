@@ -1,0 +1,8 @@
+message_id,date,platform,format,engagement_count,sentiment,top_comment
+M1,2026-05-09,X,Post,2100,Positive,"'Good to see actual data instead of hype for once'"
+M3,2026-05-21,X,Post,6400,Mixed,"Top comment (890 likes): 'Every "adoption is growing" post reads like a sales pitch. Show me the scam-prevention content instead.'"
+M3,2026-05-25,TikTok,Short video,18200,Very positive (younger audience),"'this actually made me curious, more of this'"
+M4,2026-05-23,LinkedIn,Post,1450,Positive,"'This is a genuinely underserved use case worth talking about'"
+M7,2026-06-02,Instagram,Reel,9700,Very positive,"'Sending this to my mom, she needs to see this before she trusts anyone online'"
+M8,2026-04-16,X,Post,3100,Negative,"Top comment (620 likes): 'This sounds like price talk from an org that's supposed to be neutral. Not a good look.'"
+M4,2026-06-21,TikTok,Short video,4200,Positive,"'wish more nonprofits explained it this simply'"

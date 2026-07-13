@@ -1,0 +1,11 @@
+bill_id,vendor,category,description,amount,due_date,approver,status
+BILL-1042,Northbeam Studio,Research & Data,State of Crypto 2026 phase 3 research retainer,9500,2026-07-14,MA,Pending Approval
+BILL-1043,LedgerLine Bookkeeping Software,Office & Admin,Annual subscription renewal,1200,2026-07-15,MA,Pending Approval
+BILL-1044,PeopleGrid Payroll Services,Payroll & Contractors,Bi-weekly payroll processing fee,2850,2026-07-16,Corinne Ashby,Approved
+BILL-1045,Fern & Co. Catering,Events & Travel,All-staff retreat deposit (September 12),3000,2026-07-17,Sam Ruiz,Pending Approval
+BILL-1046,Mux Video Hosting,Website & Hosting,Monthly video streaming plan - Real Stories series,640,2026-07-16,Theo Bergman,Approved
+BILL-1047,BeaconMail (ESP),Marketing & Content,Annual email platform renewal - moved to 42K+ subscriber tier,4800,2026-07-18,Priya Nair,Pending Approval
+BILL-1048,Northbeam Studio,Research & Data,June research retainer - past due,6200,2026-07-08,MA,Overdue
+BILL-1049,Willow & Vine Legal Group,Legal & Compliance,Q2 501(c)(4) filing support,2400,2026-07-22,Corinne Ashby,Pending Approval
+BILL-1050,CoreSpace Coworking,Office & Admin,Monthly desk rental - DC office,1850,2026-07-15,MA,Approved
+BILL-1051,DataPulse Analytics Add-on,Research & Data,Supplemental survey panel license - State of Crypto,5400,2026-07-21,Marcus Ibe,Pending Approval
