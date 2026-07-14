@@ -35,6 +35,8 @@ Public tutorial: hands-on Claude Code exercises for an in-person AI training day
 | MA | HR / Finance / Operations | Weekly ops brief | Meeting action-item router |
 | AN | Marketing / Campaign Strategy | Weekly campaign performance rollup | Partner fit screener |
 
+Plus a shared **`GROUP/`** exercise everyone builds together — *"Where are we losing people?"* — an engagement analysis that turns a spreadsheet, a news log, and a social report into one branded dashboard. Same task scales across all four workshop levels (chat → Excel → cowork → proactive agent).
+
 ## Design principle
 
 Every exercise embodies **"synthesize my chaos"** — the participant's real workflow involves scattered information across multiple sources, and the exercise shows Claude pulling it together into one actionable view. Not "draft an email" or "summarize a doc."

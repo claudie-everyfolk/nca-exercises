@@ -1,0 +1,16 @@
+date,platform,format,topic,content_area,impressions,engagement_rate_pct,link_clicks,comment_sentiment,post_url
+2026-01-20,Instagram,Reel,"Meet Dana: bought her first bitcoin to send money home",Real Stories,84000,7.8,3200,Positive,https://example.com/ig/p/rs-dana
+2026-02-11,TikTok,Video,"Crypto Basics: what is a wallet, in 60 seconds",Crypto Basics 101,120000,6.1,4100,Positive,https://example.com/tt/v/cb101-wallet
+2026-02-24,LinkedIn,Article,"Advanced: how rollups actually work",Crypto Basics 201,22000,1.4,380,Neutral,https://example.com/li/p/cb201-rollups
+2026-03-15,Instagram,Carousel,"5 everyday people, 5 reasons they use crypto",Real Stories,96000,8.4,4600,Positive,https://example.com/ig/p/rs-five
+2026-04-02,LinkedIn,Post,"State of Crypto 2026 is live — the numbers on everyday holders",State of Crypto Report,145000,5.2,9800,Positive,https://example.com/li/p/soc-launch
+2026-04-04,X,Thread,"10 findings from State of Crypto 2026",State of Crypto Report,210000,4.1,12400,Positive,https://example.com/x/t/soc-findings
+2026-05-06,X,Post,"Prices are down. Here's what actually matters for everyday users.",Market / Price,320000,2.2,15900,Mixed,https://example.com/x/p/may-calm
+2026-05-08,TikTok,Video,"Is your crypto safe? Scam red flags to know",Policy Explainers,280000,1.9,9800,Mixed,https://example.com/tt/v/scam-flags
+2026-05-09,Instagram,Reel,"Don't panic: 3 things to check before you sell",Market / Price,190000,1.6,5200,Negative,https://example.com/ig/p/dont-panic
+2026-06-18,TikTok,Video,"Nurse saves for her kids using crypto — her story",Real Stories,540000,9.6,28700,Positive,https://example.com/tt/v/rs-nurse-viral
+2026-07-09,Instagram,Reel,"From skeptic to saver: Marcus's first year",Real Stories,132000,8.1,6100,Positive,https://example.com/ig/p/rs-marcus
+2026-07-28,LinkedIn,Article,"Advanced: reading on-chain data (part 2)",Crypto Basics 201,19000,1.2,300,Neutral,https://example.com/li/p/cb201-onchain
+2026-08-14,TikTok,Video,"Crypto Basics: what is a stablecoin?",Crypto Basics 101,148000,6.4,5300,Positive,https://example.com/tt/v/cb101-stablecoin
+2026-09-06,Instagram,Carousel,"Teaching teens about digital money",Crypto Basics 101,88000,6.9,3600,Positive,https://example.com/ig/p/cb101-teens
+2026-09-19,TikTok,Video,"Shopkeeper takes crypto — a day in the life",Real Stories,176000,8.8,8400,Positive,https://example.com/tt/v/rs-shopkeeper
